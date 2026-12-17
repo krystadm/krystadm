@@ -12,12 +12,12 @@
       <link rel='icon' href='kdmfavicon-white.svg' type='image/svg'>
       <link rel="stylesheet" href="css/app.css">
       <link rel="stylesheet" href="css/bootstrap.min.css">
-      <link rel="stylesheet" href="https://use.typekit.net/aal6sfn.css">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 </head>
 <body>
 
       <div class="wrapper">
-      <a href="#" id="scroll" style="display: none;"><span></span></a>
 <!-- hero start -->
 
 
@@ -27,12 +27,17 @@
     <div class="col-lg-12">
 
       <div class="navbar navbar-expand-lg navbar-light">
-        <div class="navbar-brand"><img src="assets/kdmfavicon.svg" alt="KDM Logo"><a href='../index.html'>Krysta M. | Product + Visual Design</a></div>
+        <div class="navbar-brand"><img src="assets/kdmfavicon.svg" alt="KDM Logo"><a href='../index.html'>KM | Product + Visual Design</a></div>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarTogglerDemo02" aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
           <div id="nav-icon1">
-          <span></span>
-          <span></span>
-          <span></span>
+            <svg viewBox="0 0 28 28" aria-hidden="true" focusable="false">
+              <g class="menu-lines">
+                <path d="M3 6h22M3 14h22M3 22h22"></path>
+              </g>
+              <g class="close-lines">
+                <path d="M7 7l14 14M21 7L7 21"></path>
+              </g>
+            </svg>
         </div>
         </button>
 
@@ -42,15 +47,13 @@
               <a href="../index.html" class="active">Portfolio</a>
             </li>
             <li class="nav-item">
-              <a href="#about">About</a>
-            </li>
-            <li class="nav-item">
               <a href="https://www.etsy.com/shop/krystuff" target="_blank">Shop</a>
             </li>
           </ul>
         </div>
 
     </div>
+  </div>
   </div>
 </nav>
 
@@ -61,146 +64,101 @@
 <!-- hero container ends -->
 
 <!-- content starts -->
+<!-- about container start -->
+<div class="grid-content" id="about">
+  <div class="row align-items-stretch">
+    <div class="col-12 col-lg-7 mb-4 mb-lg-0">
+      <div class="title-with-thumbnail">
+        <div class="title"><h1>Krysta Madewell</h1></div>
+        <p><strong>#1 striver and explorer for/of <i>well-made</i> design.</strong></p>
+      </div>
+      <p>A lifelong creative and tech enthusiast, with a design foundation, who found themselves fitting right into the world of digital products and interfaces. I've designed for many facets, here and beyond. Thorough, detail-oriented, and humanity-driven.</p>
+    </div>
+    <div class="col-12 col-lg-5 d-flex justify-content-start justify-content-lg-center welcome-illustration-column">
+      <img class="welcome-illustration" src="assets/welcome.png" alt="Illustrated Krysta waving hello">
+    </div>
+  </div>
+</div>
+<!-- about container end -->
+
 <div id="portfolio">
-<div id="colorblock">
+<div class="colorblock">
 
   <div class="grid-content">
     <div class="row justify-content-center">
       <div class="col-lg-12 justify-content-center">
-        <div id="header" style="padding-bottom: 12px;"><h2>Featured projects</h2></div>
+        <div class="header featured-projects-heading"><h2>Featured projects</h2></div>
       </div>
     </div>
 
 
 
-              <div class="row justify-content-center">
-
-                <div class="col-lg-12 mb-4 mb-md-0">
-                  <div class="card">
-                    <div class="row">
-
-                      <div class="col-lg-6 mb-4 mb-md-1">
-                        <div class="project project6" style="cursor: pointer;" onclick="location.href='portfolio/WDT.html'"></div>
-                      </div>
-
-                      <div class="col-lg-6 mb-4 mb-md-1">
-                        <div id="subheader"><h3 style="color: #003366;">Widget Display Tool - A/B Test Manager</h3></div>
-                        <div id="subtitle"><h5>Publisher-side widget management tool</h5></div>
-                        <p>A small-but-mighty management tool for merchandising, sales, and development teams to review, test, and manage client-side A/B tests for publisher widgets.</p>
-                        <a href="portfolio/WDT.html">View Project &#8594;</a>
-                      </div>
-
-                    </div>
+              <div class="row">
+                <div class="col-12 col-sm-6 col-lg-4 mb-4">
+                  <div class="card portfolio-card">
+                    <div class="subheader"><h3>Widget Display Tool</h3></div>
+                    <div class="project project6 portfolio-clickable" onclick="location.href='portfolio/WDT.html'"></div>
+                    <div class="subtitle"><h5>UX research · Workflow design · A/B testing</h5></div>
+                    <p>A tool for organizing publisher widget A/B tests, with results and teams in one place.</p>
+                    <a class="portfolio-button button-secondary" href="portfolio/WDT.html">View Project &#8594;</a>
                   </div>
                 </div>
 
+                <div class="col-12 col-sm-6 col-lg-4 mb-4">
+                  <div class="card portfolio-card">
+                    <div class="subheader"><h3>Bellyrub Onboarding</h3></div>
+                    <div class="project project0 portfolio-clickable" onclick="location.href='portfolio/bellyrub.html'"></div>
+                    <div class="subtitle"><h5>UX research · Mobile onboarding · UI</h5></div>
+                    <p>A mobile app for custom dog profiles and meal plans, because dinner can be personal.</p>
+                    <a class="portfolio-button button-secondary" href="portfolio/bellyrub.html">View Project &#8594;</a>
+                  </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 mb-4">
+                  <div class="card portfolio-card">
+                    <div class="subheader"><h3>Mishly Project Management</h3></div>
+                    <div class="project project3 portfolio-clickable" onclick="location.href='portfolio/mishly.html'"></div>
+                    <div class="subtitle"><h5>Product design · UX/UI · Kanban workflows</h5></div>
+                    <p>A Kanban platform for creative side projects, deadlines, and an occasional coffee break.</p>
+                    <a class="portfolio-button button-secondary" href="portfolio/mishly.html">View Project &#8594;</a>
+                  </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-4 mb-4">
+                  <div class="card portfolio-card">
+                    <div class="subheader"><h3>ST Website + Rebrand</h3></div>
+                    <div class="project project1 portfolio-clickable" onclick="location.href='portfolio/sealingpage.html'"></div>
+                    <div class="subtitle"><h5>Brand identity · Web redesign · UX strategy</h5></div>
+                    <p>A defense contractor gets a brand refresh and a clearer customer journey, with fewer detours.</p>
+                    <a class="portfolio-button button-secondary" href="portfolio/sealingpage.html">View Project &#8594;</a>
+                  </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 mb-4">
+                  <div class="card portfolio-card">
+                    <div class="subheader"><h3>Moodykit Stationery Bundle</h3></div>
+                    <div class="project project2 portfolio-clickable" onclick="location.href='portfolio/moodykit.html'"></div>
+                    <div class="subtitle"><h5>Brand identity · Packaging · Illustration</h5></div>
+                    <p>A seasonal stationery subscription with cute branding and plenty of paper for happy planners.</p>
+                    <a class="portfolio-button button-secondary" href="portfolio/moodykit.html">View Project &#8594;</a>
+                  </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 mb-4">
+                  <div class="card portfolio-card">
+                    <div class="subheader"><h3>Freelance Branding</h3></div>
+                    <div class="project project5 portfolio-clickable" onclick="location.href='portfolio/miscellaneous.html'"></div>
+                    <div class="subtitle"><h5>Branding · Digital assets · Art direction</h5></div>
+                    <p>A collection of freelance branding projects, from thoughtful logos to an occasional unicorn.</p>
+                    <a class="portfolio-button button-secondary" href="portfolio/miscellaneous.html">View Project &#8594;</a>
+                  </div>
+                </div>
               </div>
-
-
-              <div class="row justify-content-center">
-
-                <div class="col-lg-6 mb-4 mb-md-0">
-                  <div class="card">
-                  <div class="project project0" style="cursor: pointer;" onclick="location.href='portfolio/bellyrub.html'"></div>
-                      <div id="subheader"><h3 style="color: #83A792;">Bellyrub - Customer Experience (for Humans)</h3></div>
-                      <div id="subtitle"><h5>End-to-end journey for a custom dog food service</h5></div>
-                        <p>A pawdorable customer service app on mobile for humans where you can create personal dog profiles and sign up for customizable meal plans.. </p>
-                        <a href="portfolio/bellyrub.html">View Project &#8594;</a>
-                      </div>
-                    </div>
-
-
-                <div class="col-lg-6">
-                  <div class="card">
-                  <div class="project project3" style="cursor: pointer;" onclick="location.href='portfolio/mishly.html'"></div>
-                      <div id="subheader"><h3 style="color: #726DA8;">Mishly - Everyday Project Management</h3></div>
-                      <div id="subtitle"><h5>Web-based personal project management platform for anyone</h5></div>
-                      <p>Designing an online platform dedicated to making our favorite Kanban Board accessible for everyday independent creatives who want to amp up their side-hustle process.</p>
-                        <a href="portfolio/mishly.html">View Project &#8594;</a>
-                    </div>
-                  </div>
-
-                </div>
-
-              <div class="row justify-content-center">
-
-
-                <div class="col-lg-6 mb-4 mb-md-0">
-                  <div class="card">
-                          <div class="project project1" style="cursor: pointer;" onclick="location.href='portfolio/sealingpage.html'"></div>
-                          <div id="subheader"><h3 style="color: #c25755;">SealingTech - Design Journey</h3></div>
-                      <div id="subtitle"><h5>Customer journey, website redesign, digital marketing</h5></div>
-                      <p>How I turned a small, defense contractor with a sparse wordpress page into a brand with an end-to-end customer journey.</p>
-                        <a href="portfolio/sealingpage.html">View Project &#8594;</a>
-                    </div>
-                  </div>
-
-
-
-                                  <div class="col-lg-6 mb-4 mb-md-0">
-                    <div class="card">
-                          <div class="project project2" style="cursor: pointer;" onclick="location.href='portfolio/moodykit.html'"></div>
-                            <div id="subheader"><h3 style="color: #aa91a8;">Moodykit - Stationery Line</h3></div>
-                            <div id="subtitle"><h5>Branding, stationery products, illustration, web</h5></div>
-                            <p>Capstone branding (and passion) project for a seasonal and cute-themed stationary subscription box.</p>
-                              <a href="portfolio/moodykit.html">View Project &#8594;</a>
-                          </div>
-                        </div>
-
-                      </div>
-
-                <div class="row justify-content-center">
-
-                  <div class="col-lg-12 mb-4 mb-md-0">
-                    <div class="card">
-                      <div class="row">
-
-                        <div class="col-lg-6 mb-4 mb-md-1">
-                        <div class="project project5" style="cursor: pointer;" onclick="location.href='portfolio/miscellaneous.html'"></div>  
-                                            </div>
-
-                        <div class="col-lg-6 mb-4 mb-md-1">
-                              <div id="subheader"><h3 style="color: #667d83;">Freelance Branding + Marketing</h3></div>
-                              <div id="subtitle"><h5>Brand identity, digital marketing assets, etc.</h5></div>
-                              <p>Sometimes you gotta start off as a unicorn designer to find out what you enjoy. Miscellaneous freelance projects.</p>
-                                <a href="portfolio/miscellaneous.html">View Project &#8594;</a>
-                        </div>
-
-                      </div>
-                    </div>
-                  </div>
-
-                </div>
 
 
 </div>
 
+</div>
 
-<!-- about container start -->
-        <div class="grid-content" id="about">
-          <div class="row">
-
-                <div class="col-lg-9 mb-4 mb-md-0">
-                 <div id="header"><h2>About me</h2></div>
-                <p>I'm Krysta <i>Madewell</i>. I design experiences, and strive for <i>well-made</i> design. <br><i>(Haaaa.. punny.)</i><p> A lifelong creative and tech enthusiast, with a design foundation, who found themselves fitting right into the world of digital products and interfaces. I've designed for many facets, here and beyond. Thorough, detail-oriented, and humanity-driven. </p>
-              </div>
-
-                  <div class="col-lg-3 mb-0 mb-md-0">
-                 <div id="header-img"><img src="assets/welcome.png" style="max-height: 240px; text-align: center;"" alt="Illustrated Krysta waving hello"></div>
-              </div>
-
-
-                
-     
-
-          </div>
-        </div>
-
-      
-    
-
-
-<!-- about container end -->
 </div>
 
 
@@ -213,23 +171,25 @@
     <div class="info">
 
       <div class="row">
-        <div class="col-lg-4" id="media">
+        <div class="col-lg-4" id="footertitle">
+          <h4>Thanks for stopping by! B-)</h4>
+        </div>
 
-          <div id="footertitle">
-            <h4>Thanks for stopping by! B-)</h4>
-          </div>
-
-          <li id="li"><a href="mailto:contact@krystadm.com" target="_blank"><img src="assets/email.png" alt="Email Icon">contact@krystadm.com</a></li>
-          <li id="ig"><a href="https://www.linkedin.com/in/krysta-madewell-ba5792a6/" target="_blank"><img src="assets/linkedin.png" alt="LinkedIn Icon">Krysta M.</a></li>
-          <div class="whitespace"></div>
-      </div>
-
-      <div class="col-lg-8" id="credit"><h4>Fueled by adequate front-end knowledge &hearts; KM &copy; 2026</h4></div>
+        <div class="col-lg-8" id="credit">
+          <ul id="media">
+            <li id="li"><a href="mailto:contact@krystadm.com" target="_blank"><img src="assets/email.png" alt="Email Icon">contact@krystadm.com</a></li>
+            <li id="ig"><a href="https://www.linkedin.com/in/krysta-madewell-ba5792a6/" target="_blank"><img src="assets/linkedin.png" alt="LinkedIn Icon">Krysta M.</a></li>
+          </ul>
+          <h4>Fueled by adequate front-end knowledge &hearts; KM &copy; 2026</h4>
+        </div>
 
     </div>
   </div>
+  </div>
 </footer>
 
+    </div>
+      </div>
 <!-- body container ends -->
 
 <!-- greensock cdn -->

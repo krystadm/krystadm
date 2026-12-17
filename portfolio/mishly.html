@@ -13,14 +13,14 @@
       <link rel='icon' href='../assets/kdmfavicon-white.svg' type='image/svg'>
       <link rel="stylesheet" href="../css/app.css">
       <link rel="stylesheet" href="../css/bootstrap.min.css">
-      <link rel="stylesheet" href="https://use.typekit.net/aal6sfn.css">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 </head>
 <body>
 
     <!--------------- wrapper starts here --------------->
 
     <div class="wrapper">
-      <a href="#" id="scroll" style="display: none;"><span></span></a>
 
 
     <!--------------- navbar starts here --------------->
@@ -29,12 +29,17 @@
       <div class="col-lg-12">
 
         <nav class="navbar navbar-expand-lg navbar-light">
-          <div class="navbar-brand"><img src="../assets/kdmfavicon.svg" alt="KDM Logo"><a href='../index.html'>Krysta M. | Product + Visual Design</a></div>
+          <div class="navbar-brand"><img src="../assets/kdmfavicon.svg" alt="KDM Logo"><a href='../index.html'>KM | Product + Visual Design</a></div>
           <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarTogglerDemo02" aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
             <div id="nav-icon1">
-            <span></span>
-            <span></span>
-            <span></span>
+              <svg viewBox="0 0 28 28" aria-hidden="true" focusable="false">
+                <g class="menu-lines">
+                  <path d="M3 6h22M3 14h22M3 22h22"></path>
+                </g>
+                <g class="close-lines">
+                  <path d="M7 7l14 14M21 7L7 21"></path>
+                </g>
+              </svg>
           </div>
           </button>
 
@@ -42,9 +47,6 @@
             <ul class="navbar-nav ml-auto mt-2 mt-lg-0">
               <li class="nav-item">
                 <a href="../index.html" class="active">Portfolio</a>
-              </li>
-              <li class="nav-item">
-                <a href="../index.html#about">About</a>
               </li>
               <li class="nav-item">
                 <a href="https://www.etsy.com/shop/krystuff" target="_blank">Shop</a>
@@ -60,7 +62,7 @@
     <!--------------- secondary navbar starts here --------------->
 
     <div class="sidebar">
-        <div id="title">Contents</div>
+        <div class="title">Process</div>
     <div class="secondary-main">
         <li><a href="#overview" class="link">Overview</a></li>
         <li><a href="#empathize" class="link">Empathize</a></li>
@@ -77,14 +79,14 @@
     <!--------------- hero container starts here --------------->
     <div class="container-flex">
         <div class="project-content">
-          <div class="row" style="background-image:url('../portfolio/mishly/mishlyhero.png'); background-position: 25%; background-repeat: no-repeat; background-size: cover; padding: 24px;">
+          <div class="row project-hero project-hero--mishly">
 
             <div class="grid-content">
               <div class="row animatable fadeInUp">
-              <div class="col-lg-7 " style="padding: 24px; background-color: rgba(255,255,255, .97); border-radius: 12px;">
-                  <div id="title"><h1>Mishly</h1></div>
+              <div class="col-lg-7 project-intro">
+                  <div class="title"><h1>Mishly</h1></div>
                   <p>Mishly is an everyday, consumer take on project management platforms, designed to be easy to use for creatives who want to amp up their side-hustle process by facilitating the communication and sharing their workflow with potential clients to bring value to their work.</p>
-                  <a class="btn btn-default" href="https://xd.adobe.com/view/469f45b6-edec-4ee7-8708-66e2db37c797-13cc/?fullscreen" target="_blank" role="button2" id="button2">View Prototype &#8594;</a></p>
+                  <a class="btn btn-default button2" href="https://xd.adobe.com/view/469f45b6-edec-4ee7-8708-66e2db37c797-13cc/?fullscreen" target="_blank" role="button2" >View Prototype &#8594;</a></p>
               </div>
 
               <div class="col-lg-4"> </div>
@@ -99,13 +101,13 @@
 
 <div class="page-section" id="overview">
 
-  <div id="colorblock">
+  <div class="colorblock">
       <div class="grid-content">
 
         <div class="row justify-content-center">
               <div class="col-lg-12 justify-content-center">
-                  <div id="subtitle"><h5>.01 Overview</h5></div>
-                  <div id="header"><h2>How might we help artists organize the project management and communications for client commissions to streamline their small business process?</h2> </div>
+                  <div class="subtitle"><h5>.01 Overview</h5></div>
+                  <div class="header"><h2>How might we help artists organize the project management and communications for client commissions to streamline their small business process?</h2> </div>
               </div>
         </div>
 
@@ -116,25 +118,26 @@
         <div class="row justify-content-center ">
 
           <div class="col-lg-4">
-                <div id="section"><h4>Duration</h4></div>
+                <div class="section-heading"><h4>Duration</h4></div>
                 <p>June 2021 – July 2021</p>
 
-                <div id="section"><h4>Role</h4></div>
+                <div class="section-heading"><h4>Role</h4></div>
                 <p>UX Researcher, UI/IX, Content</p>
 
-                <div id="section"><h4>Tools</h4></div>
+                <div class="section-heading"><h4>Tools</h4></div>
                 <p>Adobe XD, Adobe Illustrator</p>
           </div>
 
 
           <div class="col-lg-8">
             <div class="card">
-              <div id="section"><h4 style="text-align: left;">Problem</h4></div>
+              <div class="section-heading"><h4>Problem</h4></div>
                 <p>Creative and independent workers often have a hard time managing their “side hustles” or personal projects, and tend to lose a lot of value in their work because of the lack of resources to track time, organize, and communicate their progress with prospects remotely.
-              </div></p>
+                </p>
+            </div>
 
           <div class="card">
-              <div id="section"><h4 style="text-align: left;">Solution</h4></div>
+              <div class="section-heading"><h4>Solution</h4></div>
               <p>Create an all-in-one platform for these users to organize their project process from beginning to completion alone (or in collaboration with teammates or prospects) on an easy, Agile platform.</p>
             </div>
           </div>
@@ -145,15 +148,16 @@
 
 <!-- Empathize Section Starts Here -->
 
+  </div>
 <div class="page-section" id="empathize">
 
-    <div id="colorblock" >
+    <div class="colorblock" >
       <div class="grid-content">
         <div class="row justify-content-center">
 
           <div class="col-lg-12">
-              <div id="subtitle"><h5>.02 Empathize</h5></div>
-              <div id="header"><h2>Empathizing with the User</h2></div>
+              <div class="subtitle"><h5>.02 Empathize</h5></div>
+              <div class="header"><h2>Empathizing with the User</h2></div>
               <p>I researched different types of independent artists and others from creative backgrounds from social media platforms such as Instagram, Twitter, and Tumblr to see how they handled commissions and pro-bono work.
                 Many had frustrations with prospects undermining their work and not valuing their the resources and time put into bringing deliverables. To supplement this research, I found a lot of value seeing where these issues stemmed firsthand from analyzing popular posts on subreddits like r/ChoosingBeggars.
               </p>
@@ -167,29 +171,29 @@
         <div class="row justify-content-center" >
 
           <div class="col-lg-12 justify-content-center">
-            <div id="subheader"><h3>The Pain Points of Managing Art Commissions</h3></div>
+            <div class="subheader"><h3>The Pain Points of Managing Art Commissions</h3></div>
           </div>
         </div>
 
           <div class="row justify-content-center ">
 
             <div class="col-lg-3">
-                <div id="section"><h4>Organization</h4></div>
+                <div class="section-heading"><h4>Organization</h4></div>
                 <p>Files and clients can quite literally be all over the place.</p>
             </div>
 
             <div class="col-lg-3">
-                  <div id="section"><h4>Trust</h4></div>
+                  <div class="section-heading"><h4>Trust</h4></div>
                 <p>Some clients aren't aware of the hours, processes, and resources that go into creative work.</p>
             </div>
 
             <div class="col-lg-3">
-                <div id="section"><h4>Communication</h4></div>
+                <div class="section-heading"><h4>Communication</h4></div>
                   <p>Communication can often get lost across platforms and busy feeds.</p>
             </div>
 
             <div class="col-lg-3">
-                <div id="section"><h4>Documentation</h4></div>
+                <div class="section-heading"><h4>Documentation</h4></div>
                   <p>Some creatives may lose track of progress from start to finish.</p>
             </div>
 
@@ -201,7 +205,7 @@
         <div class="row justify-content-center ">
 
           <div class="col-lg-4">
-              <div id="subheader"><h3>User Persona: Erin</h3></div>
+              <div class="subheader"><h3>User Persona: Erin</h3></div>
               <p>Erin wants a reliable way to manage her tasks remotely and bring value to her commission work.</p>
           </div>
 
@@ -216,7 +220,7 @@
     <div class="grid-content">
       <div class="row justify-content-center">
             <div class="col-lg-4">
-            <div id="subheader"><h3>Problem Statement</h3></div>
+            <div class="subheader"><h3>Problem Statement</h3></div>
             </div>
 
               <div class="col-lg-8 project-image">
@@ -232,13 +236,13 @@
 
 <div class="page-section" id="define">
 
-    <div id="colorblock" >
+    <div class="colorblock" >
         <div class="grid-content">
           <div class="row justify-content-center">
 
             <div class="col-lg-12">
-                <div id="subtitle"><h5>.03 Define</h5></div>
-                <div id="header"><h2>Defining the Journey</h2></div>
+                <div class="subtitle"><h5>.03 Define</h5></div>
+                <div class="header"><h2>Defining the Journey</h2></div>
                 <p>After a study on competitive platforms, such as Asana (professional project management) and Blackboard (educational project management), I mapped out the key journeys and features that were relevant to the User Journey of commissioning artists. This included accessing communication through platforms such as email and social media from the web, and going into "checklists" or journeys to track their productivity. </p>
             </div>
 
@@ -250,7 +254,7 @@
           <div class="row justify-content-center ">
 
               <div class="col-lg-4">
-                <div id="subheader"><h3>Mishly Sitemap</h3></div>
+                <div class="subheader"><h3>Mishly Sitemap</h3></div>
               </div>
 
                 <div class="col-lg-8 project-image">
@@ -266,14 +270,14 @@
 
 <div class="page-section" id="ideate">
 
-    <div id="colorblock" >
+    <div class="colorblock" >
       <div class="grid-content">
         <div class="row justify-content-center">
 
           <div class="col-lg-12">
             <div id="sectionblurb">
-              <div id="subtitle"><h5>.04 Ideate</h5></div>
-              <div id="header"><h2>Ideating the Solution</h2></div>
+              <div class="subtitle"><h5>.04 Ideate</h5></div>
+              <div class="header"><h2>Ideating the Solution</h2></div>
                 <p>After mapping out the features for the Mishly platform, I was challenged with how to lay out these features to make them easily accessible and easy to understand. Having a central dashboard with subsections was an idea I thought would be the easiest way to organize and access different types of process stages and interactions. Something I approached differently was creating a "visual design" system earlier in the process, so I could have a more accurate estimation on how to lay out buttons and organize content through colors and shapes later down the road.</p>
               </div>
 
@@ -286,7 +290,7 @@
                 <div class="row justify-content-center ">
 
                     <div class="col-lg-4">
-                      <div id="subheader"><h3>Preliminary Design</h3></div>
+                      <div class="subheader"><h3>Preliminary Design</h3></div>
                       <p>Mishly would be accessed through the homepage which advertises the platform, then you will be able to log in and access the native platform through the web (desktop and mobile).</p>
                     </div>
 
@@ -301,7 +305,7 @@
                 <div class="row justify-content-center ">
 
                   <div class="col-lg-12">
-                    <div id="subheader"><h3>Design System</h3></div>
+                    <div class="subheader"><h3>Design System</h3></div>
                     <p>My goal when creating the visual system guidelines was for a clean UI to invoke an organized feel and bring more attention to information and components. Because of this, I used cooler tones and equal strokes with the iconography to make this as clean and straight forward as possible. I used a lot of rounder shapes for a softer feel and used illustrations sparingly. For design principles, I wanted to keep all relative information in proximity and prioritize whitespace.</p>
                   </div>
 
@@ -324,13 +328,13 @@
 
 <div class="page-section" id="test">
 
-  <div id="colorblock">
+  <div class="colorblock">
     <div class="grid-content">
       <div class="row justify-content-center">
 
         <div class="col-lg-12">
-          <div id="subtitle"><h5>.05 Test</h5></div>
-          <div id="header"><h2>Testing and Gathering Insights</h2></div>
+          <div class="subtitle"><h5>.05 Test</h5></div>
+          <div class="header"><h2>Testing and Gathering Insights</h2></div>
           <p>
           </p>
         </div>
@@ -343,7 +347,7 @@
                 <div class="row justify-content-center ">
 
                   <div class="col-lg-8">
-                    <div id="section"><h4>Research Questions</h4></div>
+                    <div class="section-heading"><h4>Research Questions</h4></div>
                       <ul>
                         <li>Does this app function well responsively?</li>
                         <li>Are all steps in order to include different types of work and commissions?</li>
@@ -351,7 +355,7 @@
                   </div>
 
                   <div class="col-lg-4">
-                    <div id="section"><h4>Key Performance Indicators</h4></div>
+                    <div class="section-heading"><h4>Key Performance Indicators</h4></div>
                       <p>
                         <ul>
                         <li>System Usability Scale</li>
@@ -367,7 +371,7 @@
                 <div class="row justify-content-center ">
 
                   <div class="col-lg-8">
-                      <div id="section"><h4>Methodology</h4></div>
+                      <div class="section-heading"><h4>Methodology</h4></div>
                       <p>
                         <ul>
                         <li>Study type: Moderated Usability study</li>
@@ -379,7 +383,7 @@
                   </div>
 
                   <div class="col-lg-4">
-                      <div id="section"><h4>Tasks</h4></div>
+                      <div class="section-heading"><h4>Tasks</h4></div>
                       <p>
                         <ul>
                         <li>Log In</li>
@@ -398,7 +402,7 @@
           <div class="grid-content">
             <div class="row justify-content-center ">
               <div class="col-lg-12">
-                <div id="subheader"><h3>Gathering Insights</h3></div>
+                <div class="subheader"><h3>Gathering Insights</h3></div>
                 <p></p>
               </div>
             </div>
@@ -407,28 +411,28 @@
 
                 <div class="col-lg-3">
                   <div class="card">
-                    <div id="section"><h4>Mobile Accessibility</h4></div>
+                    <div class="section-heading"><h4>Mobile Accessibility</h4></div>
                     <p>Some buttons were not optimized to be accessible for bigger fingers/smaller phones on the project editing sections.</p>
                   </div>
                 </div>
 
                 <div class="col-lg-3">
                   <div class="card">
-                  <div id="section"><h4>Adding Projects</h4></div>
+                  <div class="section-heading"><h4>Adding Projects</h4></div>
                   <p>“Add” button was not clear to find from the dashboard.</p>
                 </div>
                 </div>
 
                 <div class="col-lg-3">
                   <div class="card">
-                    <div id="section"><h4>Logging In</h4></div>
+                    <div class="section-heading"><h4>Logging In</h4></div>
                       <p>It was difficult to log in without multiple entry points as a “returning user”.</p>
                     </div>
                   </div>
 
                   <div class="col-lg-3">
                     <div class="card">
-                    <div id="section"><h4>Copywriting</h4></div>
+                    <div class="section-heading"><h4>Copywriting</h4></div>
                     <p>Some users pointed out concerns about how content was focused too much on "transactional commissions" but not considering "pro-bono" work.</p>
                     </div>
                   </div>
@@ -452,13 +456,13 @@
 
 <div class="page-section" id="iterate">
 
-            <div id="colorblock" >
+            <div class="colorblock" >
               <div class="grid-content">
                 <div class="row justify-content-center">
 
                   <div class="col-lg-12">
-                      <div id="subtitle"><h5>.06 Iterate</h5></div>
-                      <div id="header"><h2>Iterating the Final Result</h2></div>
+                      <div class="subtitle"><h5>.06 Iterate</h5></div>
+                      <div class="header"><h2>Iterating the Final Result</h2></div>
                       <p>I processed the sythesis of research data along with external feedback from teammates and peers to further improve the accessibility, content, and visual design of the Mishly platform. With this, I added multiple "log in" CTAs, added callouts to "add project", and most importantly, optimized the mobile layouts.</p>
                     </div>
 
@@ -486,18 +490,19 @@
 
 </div>
 
+  </div>
 <!-- Reflect Section Starts Here -->
 
 <div class="page-section" id="Reflect">
 
-  <div id="colorblock" >
+  <div class="colorblock" >
 
               <div class="grid-content">
                 <div class="row justify-content-center">
 
                   <div class="col-lg-12">
-                      <div id="subtitle"><h5>.07 Reflect</h5></div>
-                      <div id="header"><h2>My thoughts on Mishly?</h2></div>
+                      <div class="subtitle"><h5>.07 Reflect</h5></div>
+                      <div class="header"><h2>My thoughts on Mishly?</h2></div>
                       <p>With this project, I wanted to focus more on simplifying features that exist in the world to solve and manage complex workflows, except something more tailored for everyone to use. I think project management platforms still need a lot of work and improvement, especially in the remote age, and Agile processes are something that could be implemented in more everyday things. I'd like these ideas to result in a workflow that empowers those who create for both work and fun.</</p>
                     </div>
 
@@ -510,7 +515,7 @@
           <div class="row justify-content-center ">
 
           <div class="col-lg-6">
-            <div id="section"><h4>Lessons Learned</h4></div>
+            <div class="section-heading"><h4>Lessons Learned</h4></div>
             <p>
               <ul>
               <li>Project management tools are a complex web of features and it is hard to conclude whether I have provided enough solutions for the average sidehustler.</li>
@@ -520,7 +525,7 @@
           </div>
 
           <div class="col-lg-6">
-            <div id="section"><h4>Next Steps</h4></div>
+            <div class="section-heading"><h4>Next Steps</h4></div>
             <p>
               <ul>
               <li>Learn what is efficient and necessary before coming up with a complex product. Let's try this again with a team someday!</li>
@@ -539,14 +544,15 @@
 
 
 <!-- Project Ends Here -->
+  </div>
 
 
 
 
 <!--------------- project nav start here --------------->
 
-          <div class="grid-content">
-            <div class="row justify-content-center" id="nav-row">
+          <div class="grid-content project-nav-container">
+            <div class="row justify-content-center nav-row">
 
                     <div class="col-6 prev">
                       <a href='../portfolio/bellyrub.html'>&xlarr; Bellyrub</a>
@@ -568,30 +574,32 @@
     <div class="info">
 
       <div class="row">
-        <div class="col-lg-4" id="media">
+        <div class="col-lg-4" id="footertitle">
+          <h4>Thanks for stopping by! B-)</h4>
+        </div>
 
-          <div id="footertitle">
-            <h4>Thanks for stopping by! B-)</h4>
-          </div>
-
-          <li id="li"><a href="mailto:contact@krystadm.com" target="_blank"><img src="../assets/email.png" alt="Email Icon">contact@krystadm.com</a></li>
-          <li id="ig"><a href="https://www.linkedin.com/in/krysta-madewell-ba5792a6/" target="_blank"><img src="../assets/linkedin.png" alt="LinkedIn Icon">Krysta M.</a></li>
-          <div class="whitespace"></div>
-      </div>
-
-      <div class="col-lg-8" id="credit"><h4>Fueled by adequate front-end knowledge &hearts; KM &copy; 2026</h4></div>
+        <div class="col-lg-8" id="credit">
+          <ul id="media">
+            <li id="li"><a href="mailto:contact@krystadm.com" target="_blank"><img src="../assets/email.png" alt="Email Icon">contact@krystadm.com</a></li>
+            <li id="ig"><a href="https://www.linkedin.com/in/krysta-madewell-ba5792a6/" target="_blank"><img src="../assets/linkedin.png" alt="LinkedIn Icon">Krysta M.</a></li>
+          </ul>
+          <h4>Fueled by adequate front-end knowledge &hearts; KM &copy; 2026</h4>
+        </div>
 
     </div>
   </div>
+  </div>
 </footer>
 
+  </div>
+  </div>
 <!-- body container ends -->
 
 <!-- greensock cdn -->
       <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/2.1.2/TweenMax.min.js"></script>
       <script src="https://code.jquery.com/jquery-3.4.1.js"></script>
       <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.0/jquery.min.js"></script>
-      <script src="js/bootstrap.min.js"></script>
-      <script src="js/app.js"></script>
+      <script src="../js/bootstrap.min.js"></script>
+      <script src="../js/app.js"></script>
 </body>
 </html>

@@ -12,14 +12,14 @@
       <link rel='icon' href='kdmfavicon-white.svg' type='image/svg'>
       <link rel="stylesheet" href="css/app.css">
       <link rel="stylesheet" href="css/bootstrap.min.css">
-      <link rel="stylesheet" href="https://use.typekit.net/aal6sfn.css">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 </head>
 <body>
 
     <!--------------- wrapper starts here --------------->
 
     <div class="wrapper">
-      <a href="#" id="scroll" style="display: none;"><span></span></a>
 
 
     <!--------------- navbar starts here --------------->
@@ -28,12 +28,17 @@
       <div class="col-lg-12">
 
         <div class="navbar navbar-expand-lg navbar-light">
-          <div class="navbar-brand"><img src="../kdmfavicon.svg" alt="KDM Logo"><a href='../index.html'>Krysta M. | Product + Visual Design</a></div>
+          <div class="navbar-brand"><img src="../kdmfavicon.svg" alt="KDM Logo"><a href='../index.html'>KM | Product + Visual Design</a></div>
           <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarTogglerDemo02" aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
             <div id="nav-icon1">
-            <span></span>
-            <span></span>
-            <span></span>
+              <svg viewBox="0 0 28 28" aria-hidden="true" focusable="false">
+                <g class="menu-lines">
+                  <path d="M3 6h22M3 14h22M3 22h22"></path>
+                </g>
+                <g class="close-lines">
+                  <path d="M7 7l14 14M21 7L7 21"></path>
+                </g>
+              </svg>
           </div>
           </button>
 
@@ -41,9 +46,6 @@
             <ul class="navbar-nav ml-auto mt-2 mt-lg-0">
               <li class="nav-item">
                 <a href="../index.html">Portfolio</a>
-              </li>
-              <li class="nav-item">
-                <a href="../about.html" class="active">About</a>
               </li>
               <li class="nav-item">
                 <a href="https://www.etsy.com/shop/krystuff" target="_blank">Shop</a>
@@ -59,18 +61,18 @@
   <div class="project-content">
 
   <!-- About Section Starts Here -->
-  <div class="row" style="background-image: linear-gradient(to top, #edf2f1, #f7fcfb); padding: 24px;">
+  <div class="row about-hero">
       <div class="grid-content">
         <div class="row justify-content-center">
 
               <div class="col-lg-3 project-image mb-4 mb-md-0 justify-content-center">
-                <img src="IMG_5559.JPG" style="max-height: 400px; display: block; margin: 0 auto;">
+                <img class="about-photo" src="IMG_5559.JPG">
               </div>
 
 
           <div class="col-lg-9 animatable fadeInUp">
             <div class="card">
-              <div id="header"><h2>Krysta M.</h2> </div>
+              <div class="header"><h2>Krysta M.</h2> </div>
               <p>Multi-disciplinary designer My childhood hobbies consisted of gaming, tinkering with dad's spare work laptops, and learning how to customize things like forum signatures and webpages. Along that line, I found a passion for multimedia arts, venturing into every medium I could. There was no doubt that I'd be a designer today.<p>I started my career and education in digital design, jumping around in different concentrations, but I've always been drawn to interactivity.<p>Today, I am endlessly working with teams to create meaningful experiences, establishing systems, and sometimes being a boundary-pushing creative if the opportunity alllows. :-)</p>
 
         </div>
@@ -81,22 +83,22 @@
 
 
 <!-- Work Section Starts Here -->
-<div id="colorblock">
-        <div class="row justify-content-center" style=" padding: 32px;border-top: 1px solid #fff; border-bottom: 1px solid #fff;">
+<div class="colorblock">
+        <div class="row justify-content-center about-experience">
 
           <div class="col-lg-4 sm-6">
-            <div id="header"><h2 style="text-align: center;">Experience</h2></div>
+            <div class="header"><h2 class="about-experience-heading">Experience</h2></div>
           </div>
 
 
           <div class="col-lg-4 mb-4 mb-md-0">
             <p>Digital Media Coordinator / Designer<br>2019 – 2021</p>
-            <div id="subtitle"><h5>Sealing Technologies, Inc.</h5></div>
+            <div class="subtitle"><h5>Sealing Technologies, Inc.</h5></div>
           </div>
 
           <div class="col-lg-4 mb-4 mb-md-0">
             <p>Product + UX Designer<br>2021 – Present</p>
-            <div id="subtitle"><h5>QuinStreet</h5></div>
+            <div class="subtitle"><h5>QuinStreet</h5></div>
           </div>
 
       </div>
@@ -106,7 +108,7 @@
 
 
 <!-- Adhoc Section Starts Here -->
-<!-- <div class="row" style="background-image: linear-gradient(to bottom, #edf2f1, #f7fcfb); padding: 24px;">
+<!-- <div class="row about-hero">
 
       <div class="grid-content">
         <div class="row justify-content-center">
@@ -116,12 +118,12 @@
             <div class="row justify-content-center">
 
               <div class="col-lg-6 project-image">
-                <img src="shinjidog.png" style="max-height: 400px;'">
+                <img class="about-photo" src="shinjidog.png">
               </div>
 
               <div class="col-lg-6">
-                <div id="subheader"><h3>Shinjiro "Shinji" Madewell</h3></div>
-                <div id="subtitle"><h5>He was born as my colleague in 2019</h5></div>
+                <div class="subheader"><h3>Shinjiro "Shinji" Madewell</h3></div>
+                <div class="subtitle"><h5>He was born as my colleague in 2019</h5></div>
               </div>
 
             </div>
@@ -131,11 +133,11 @@
             <div class="row justify-content-center">
 
               <div class="col-lg-6 project-image">
-                <img src="shinjidog.png" style="max-height: 400px;'">
+                <img class="about-photo" src="shinjidog.png">
               </div>
 
               <div class="col-lg-6">
-                <div id="subtitle"><h5>Shinjiro "Shinji" Madewell</h5></div>
+                <div class="subtitle"><h5>Shinjiro "Shinji" Madewell</h5></div>
 
                     <li>He was born as my colleague in 2019</li>
 
@@ -168,18 +170,17 @@
     <div class="info">
 
       <div class="row">
-        <div class="col-lg-4" id="media">
+        <div class="col-lg-4" id="footertitle">
+          <h4>Thanks for stopping by! B-)</h4>
+        </div>
 
-          <div id="footertitle">
-            <h4>Thanks for stopping by! B-)</h4>
-          </div>
-
-          <li id="li"><a href="mailto:contact@krystadm.com" target="_blank"><img src="../email.png" alt="Email Icon">contact@krystadm.com</a></li>
-          <li id="ig"><a href="https://www.linkedin.com/in/krysta-madewell-ba5792a6/" target="_blank"><img src="../linkedin.png" alt="LinkedIn Icon">Krysta M.</a></li>
-          <div class="whitespace"></div>
-      </div>
-
-      <div class="col-lg-8" id="credit"><h4>powered by bootstrap + winging it &hearts; KM &copy; 2024</h4></div>
+        <div class="col-lg-8" id="credit">
+          <ul id="media">
+            <li id="li"><a href="mailto:contact@krystadm.com" target="_blank"><img src="../email.png" alt="Email Icon">contact@krystadm.com</a></li>
+            <li id="ig"><a href="https://www.linkedin.com/in/krysta-madewell-ba5792a6/" target="_blank"><img src="../linkedin.png" alt="LinkedIn Icon">Krysta M.</a></li>
+          </ul>
+          <h4>powered by bootstrap + winging it &hearts; KM &copy; 2024</h4>
+        </div>
 
     </div>
   </div>

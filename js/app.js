@@ -32,15 +32,6 @@ $(document).ready(function(){
 
       // nav animation ends
 
-    // active links
-
-      $( document ).ready(function() {
-    var urlArray = window.location.pathname.split( '/' );
-    var pagAtual =urlArray[urlArray.length -1];
-    $("a[href*="+pagAtual+"]").css("color","#67E8A7");
-  });
-
-
   // Trigger CSS animations on scroll.
 
 jQuery(function($) {
@@ -73,57 +64,54 @@ jQuery(function($) {
 
 });
 
-// back to top
-
-$(document).ready(function(){
-    $(window).scroll(function(){
-        if ($(this).scrollTop() > 100) {
-            $('#scroll').fadeIn("fast");
-        } else {
-            $('#scroll').fadeOut("fast");
-        }
-    });
-    $('#scroll').click(function(){
-        $("html, body").animate({ scrollTop: 0 }, 600);
-        return false;
-    });
-});
-
-
 $(document).ready(function() {
-		$('a[href*=#]').bind('click', function(e) {
-				e.preventDefault(); // prevent hard jump, the default behavior
+		$('.sidebar .secondary-main a[href^="#"]').on('click', function(e) {
+				var target = $(this.hash);
+				if (!target.length) {
+						return;
+				}
 
-				var target = $(this).attr("href"); // Set the target as variable
-
-				// perform animated scrolling by getting top-position of target-element and set it as scroll target
+				e.preventDefault();
 				$('html, body').stop().animate({
-						scrollTop: $(target).offset().top
+						scrollTop: target.offset().top
 				}, 300, function() {
-						location.hash = target; //attach the hash (#jumptarget) to the pageurl
-				});
-
-				return false;
+						location.hash = this.hash;
+				}.bind(this));
 		});
 });
 
 // secondary nav
 
+function updateSidebarVisibility() {
+		var sidebar = $('.sidebar');
+		if (window.matchMedia("(max-width: 991.98px)").matches) {
+				sidebar.stop(true, true).hide();
+		} else if ($(window).scrollTop() >= 16) {
+				sidebar.stop(true, true).fadeIn("fast");
+		} else {
+				sidebar.stop(true, true).fadeOut("fast");
+		}
+}
+
+$(window).on('resize', updateSidebarVisibility);
+
 $(window).scroll(function() {
 		var scrollDistance = $(window).scrollTop();
 
 		// Show/hide menu on scroll
-		if (scrollDistance >= 16) {
-				$('.sidebar').fadeIn("fast");
-		} else {
-				$('.sidebar').fadeOut("fast");
-		}
+		updateSidebarVisibility();
 
-		// Assign active class to nav links while scolling
-		$('#link').each(function(i) {
-				if ($(this).position().top <= scrollDistance) {
-						$('.sidebar a.active').removeClass('active');
-						$('.sidebar a').eq(i).addClass('active');
+		// Assign active class to section links while scrolling
+		var sectionLinks = $('.sidebar .secondary-main a[href^="#"]');
+		var activeLink = sectionLinks.first();
+
+		sectionLinks.each(function() {
+				var section = document.getElementById(this.hash.slice(1));
+				if (section && $(section).offset().top <= scrollDistance + 100) {
+						activeLink = $(this);
 				}
 		});
+
+		sectionLinks.removeClass('active');
+		activeLink.addClass('active');
 }).scroll();
