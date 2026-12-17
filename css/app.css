@@ -300,8 +300,7 @@ transform: translateY(-7px) rotate(-45deg);
       #title h1 {
       font-family: "Quicksand", sans-serif; !important;
       font-optical-sizing: auto;
-      font-optical-sizing: auto;
-      font-size: 48pt !important;
+      font-size: 42pt !important;
       text-align: left;
       font-weight: 800;
       font-style: normal;
